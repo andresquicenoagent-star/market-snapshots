@@ -1,9 +1,9 @@
 {
   "activo": "BTC-USDT",
-  "generadoUtc": "2026-12-17 16:19:47 UTC",
-  "generadoLocal": "2026-12-17 16:19:47",
+  "generadoUtc": "2026-12-17 20:42:18 UTC",
+  "generadoLocal": "2026-12-17 20:42:18",
   "fuente": "OKX (api.okx.com, publico)",
-  "precioActual": 45497.0,
+  "precioActual": 46169.2,
   "timeframes": {
     "Diario": {
       "timeframe": "Diario",
@@ -164,31 +164,30 @@
     "4h": {
       "timeframe": "4h",
       "velasCerradas": 299,
-      "ultimoCierre": 45537.0,
-      "fechaUltimoCierre": "2026-12-17 12:00 UTC",
-      "ema10": 44977.12,
-      "ema21": 45314.2,
-      "ema55": 46803.11,
+      "ultimoCierre": 45886.7,
+      "fechaUltimoCierre": "2026-12-17 16:00 UTC",
+      "ema10": 45142.49,
+      "ema21": 45366.25,
+      "ema55": 46770.37,
       "ema10SobreEma55": false,
-      "ema55Pendiente5": -327.87,
-      "precioVsEma55Pct": -2.71,
-      "emaSeparacionPct": 3.9,
-      "emaSeparacionPctHace5": 5.64,
+      "ema55Pendiente5": -250.21,
+      "precioVsEma55Pct": -1.89,
+      "emaSeparacionPct": 3.48,
+      "emaSeparacionPctHace5": 5.58,
       "emaEstrechandose": true,
-      "adx": 26.97,
-      "adxHace5": 32.6,
+      "adx": 25.5,
+      "adxHace5": 33.09,
       "adxSubiendo": false,
-      "diPlus": 19.79,
-      "diMinus": 18.36,
-      "atr14": 1101.08,
-      "atrPct": 2.42,
+      "diPlus": 19.47,
+      "diMinus": 17.13,
+      "atr14": 1095.59,
+      "atrPct": 2.39,
       "squeezeComprimido": false,
       "squeezeBarrasComprimido": 0,
-      "momentum": -800.84,
-      "momentumPrev": -1247.33,
+      "momentum": -331.98,
+      "momentumPrev": -800.84,
       "momentumExpandiendo": false,
       "momentumSerie": [
-        546.23,
         669.54,
         754.84,
         761.67,
@@ -211,15 +210,16 @@
         -2100.42,
         -1727.03,
         -1247.33,
-        -800.84
+        -800.84,
+        -331.98
       ],
-      "momentumPendiente3": 1299.58,
+      "momentumPendiente3": 1395.04,
       "momentumSignoTramo": -1,
-      "momentumBarrasTramo": 17,
+      "momentumBarrasTramo": 18,
       "momentumPicoTramo": -2572.93,
       "momentumPicoPrevio": -2125.15,
       "momentumPicoVsPrevioPct": 121,
-      "momentumBarrasDesdePico": 5,
+      "momentumBarrasDesdePico": 6,
       "momentumGirando": true,
       "divergenciaBajista": false,
       "divergenciaAlcista": false,
@@ -227,9 +227,9 @@
       "rangoLookback": 42,
       "rangoAlto": 48747.6,
       "rangoBajo": 42511.6,
-      "posicionEnRangoPct": 48.52,
+      "posicionEnRangoPct": 54.12,
       "poc": 47335.65,
-      "valueAreaAlto": 57853.01,
+      "valueAreaAlto": 57456.13,
       "valueAreaBajo": 41183.98,
       "swingHighs": [
         51100.1,
@@ -249,43 +249,43 @@
       "areaNoOperableCond4PrecedidoLateral": false,
       "areaNoOperable": false,
       "falloEnMaximoAnterior": false,
-      "falloEnMaximoDistanciaAtr": 2.33,
+      "falloEnMaximoDistanciaAtr": 2.34,
       "zigzagUmbralAtr": 3.0,
-      "zigzagUmbralPrecio": 3303.23,
+      "zigzagUmbralPrecio": 3286.78,
       "zigzagPivotes": [
         {
           "tipo": "L",
           "precio": 40787.1,
-          "barrasAtras": 72,
+          "barrasAtras": 73,
           "enCurso": false
         },
         {
           "tipo": "H",
           "precio": 51100.1,
-          "barrasAtras": 47,
+          "barrasAtras": 48,
           "enCurso": false
         },
         {
           "tipo": "L",
           "precio": 45650.0,
-          "barrasAtras": 36,
+          "barrasAtras": 37,
           "enCurso": false
         },
         {
           "tipo": "H",
           "precio": 48747.6,
-          "barrasAtras": 26,
+          "barrasAtras": 27,
           "enCurso": false
         },
         {
           "tipo": "L",
           "precio": 42511.6,
-          "barrasAtras": 5,
+          "barrasAtras": 6,
           "enCurso": false
         },
         {
           "tipo": "H",
-          "precio": 46343.5,
+          "precio": 46497.2,
           "barrasAtras": 0,
           "enCurso": true
         }
@@ -301,7 +301,7 @@
         13.36,
         7.59,
         15.29,
-        9.39
+        9.77
       ],
       "canalLineaBase02": null,
       "canalLineaBase02Rota": null,
@@ -309,45 +309,41 @@
       "correccionRetrocesoBPct": 201.32,
       "fiboUltimoTramo": {
         "desde": 42511.6,
-        "hasta": 46343.5,
-        "r382": 44879.71,
-        "r50": 44427.55,
-        "r618": 43975.39,
-        "r786": 43331.63
+        "hasta": 46497.2,
+        "r382": 44974.7,
+        "r50": 44504.4,
+        "r618": 44034.1,
+        "r786": 43364.52
       },
       "velaVivaAbierta": true
     },
     "1h": {
       "timeframe": "1h",
       "velasCerradas": 299,
-      "ultimoCierre": 45537.0,
-      "fechaUltimoCierre": "2026-12-17 15:00 UTC",
-      "ema10": 45417.28,
-      "ema21": 45052.16,
-      "ema55": 44989.33,
+      "ultimoCierre": 45886.7,
+      "fechaUltimoCierre": "2026-12-17 19:00 UTC",
+      "ema10": 45760.26,
+      "ema21": 45364.83,
+      "ema55": 45131.22,
       "ema10SobreEma55": true,
-      "ema55Pendiente5": 140.43,
-      "precioVsEma55Pct": 1.22,
-      "emaSeparacionPct": 0.95,
-      "emaSeparacionPctHace5": 0.21,
+      "ema55Pendiente5": 162.19,
+      "precioVsEma55Pct": 1.67,
+      "emaSeparacionPct": 1.39,
+      "emaSeparacionPctHace5": 0.94,
       "emaEstrechandose": false,
-      "adx": 30.85,
-      "adxHace5": 26.71,
+      "adx": 35.05,
+      "adxHace5": 29.99,
       "adxSubiendo": true,
-      "diPlus": 26.95,
-      "diMinus": 11.01,
-      "atr14": 563.32,
-      "atrPct": 1.24,
+      "diPlus": 27.83,
+      "diMinus": 11.38,
+      "atr14": 542.08,
+      "atrPct": 1.18,
       "squeezeComprimido": false,
       "squeezeBarrasComprimido": 0,
-      "momentum": 1331.25,
-      "momentumPrev": 1475.17,
+      "momentum": 951.11,
+      "momentumPrev": 1101.53,
       "momentumExpandiendo": false,
       "momentumSerie": [
-        -1160.99,
-        -1222.45,
-        -1129.82,
-        -1028.1,
         -905.83,
         -744.55,
         -576.86,
@@ -367,23 +363,27 @@
         1623.62,
         1518.39,
         1475.17,
-        1331.25
+        1331.25,
+        1216.14,
+        1185.85,
+        1101.53,
+        951.11
       ],
-      "momentumPendiente3": -292.37,
+      "momentumPendiente3": -265.03,
       "momentumSignoTramo": 1,
-      "momentumBarrasTramo": 15,
+      "momentumBarrasTramo": 19,
       "momentumPicoTramo": 1662.47,
       "momentumPicoPrevio": 649.09,
       "momentumPicoVsPrevioPct": 256,
-      "momentumBarrasDesdePico": 4,
+      "momentumBarrasDesdePico": 8,
       "momentumGirando": true,
       "divergenciaBajista": false,
       "divergenciaAlcista": false,
       "crucesEma55Ultimas20": 1,
       "rangoLookback": 48,
-      "rangoAlto": 46343.5,
+      "rangoAlto": 46497.2,
       "rangoBajo": 42511.6,
-      "posicionEnRangoPct": 78.95,
+      "posicionEnRangoPct": 84.68,
       "poc": 46824.83,
       "valueAreaAlto": 48227.93,
       "valueAreaBajo": 44694.2,
@@ -394,10 +394,10 @@
         45344.6
       ],
       "swingLows": [
-        44130.0,
         43400.0,
         42511.6,
-        44810.1
+        44810.1,
+        45058.9
       ],
       "areaNoOperableCond1TechoTocado": true,
       "areaNoOperableCond2LomoIgualOMayor": true,
@@ -407,42 +407,42 @@
       "falloEnMaximoAnterior": true,
       "falloEnMaximoDistanciaAtr": 0.06,
       "zigzagUmbralAtr": 3.0,
-      "zigzagUmbralPrecio": 1689.95,
+      "zigzagUmbralPrecio": 1626.25,
       "zigzagPivotes": [
         {
           "tipo": "L",
           "precio": 45650.0,
-          "barrasAtras": 144,
+          "barrasAtras": 148,
           "enCurso": false
         },
         {
           "tipo": "H",
           "precio": 48747.6,
-          "barrasAtras": 106,
+          "barrasAtras": 110,
           "enCurso": false
         },
         {
           "tipo": "L",
           "precio": 43678.3,
-          "barrasAtras": 57,
+          "barrasAtras": 61,
           "enCurso": false
         },
         {
           "tipo": "H",
           "precio": 46184.6,
-          "barrasAtras": 51,
+          "barrasAtras": 55,
           "enCurso": false
         },
         {
           "tipo": "L",
           "precio": 42511.6,
-          "barrasAtras": 21,
+          "barrasAtras": 25,
           "enCurso": false
         },
         {
           "tipo": "H",
-          "precio": 46343.5,
-          "barrasAtras": 0,
+          "precio": 46497.2,
+          "barrasAtras": 1,
           "enCurso": true
         }
       ],
@@ -457,7 +457,7 @@
         11.1,
         5.49,
         8.05,
-        8.39
+        8.73
       ],
       "canalLineaBase02": null,
       "canalLineaBase02Rota": null,
@@ -465,11 +465,11 @@
       "correccionRetrocesoBPct": 146.55,
       "fiboUltimoTramo": {
         "desde": 42511.6,
-        "hasta": 46343.5,
-        "r382": 44879.71,
-        "r50": 44427.55,
-        "r618": 43975.39,
-        "r786": 43331.63
+        "hasta": 46497.2,
+        "r382": 44974.7,
+        "r50": 44504.4,
+        "r618": 44034.1,
+        "r786": 43364.52
       },
       "velaVivaAbierta": true
     }
